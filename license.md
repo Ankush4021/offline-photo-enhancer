@@ -223,7 +223,7 @@ server-grade GPUs will be quicker. The app still works — it just takes longer.
 | **License** | Shared under the MIT License |
 | **Instructions** | the button in the Quick Start section |
 
-*Updated 2026-11-28 · Shared under the MIT License*
+*Updated 2026-11-29 · Shared under the MIT License*
 
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
